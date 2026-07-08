@@ -1,0 +1,41 @@
+{
+  "name": "mcp-terminal-monitor",
+  "version": "1.0.0",
+  "description": "MCP Server for terminal system monitoring - Docker stats, ports, logs, disk & CPU/RAM",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "mcp-terminal-monitor": "./dist/index.js"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "test": "node --test dist/**/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "docker",
+    "monitoring",
+    "system",
+    "terminal"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.24.1",
+    "dockerode": "^4.0.2",
+    "systeminformation": "^5.23.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/dockerode": "^3.3.32",
+    "@types/systeminformation": "^3.23.1",
+    "typescript": "^5.7.2",
+    "tsx": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
